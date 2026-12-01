@@ -2,11 +2,11 @@ import streamlit as st
 import pandas as pd
 import numpy as np
 
-## Title of the aplication
+## Title of the application
 st.title("Hello Streamlit")
 
-## Diplay a Simple Text
-st.write("This is a imple text")
+## Display a simple text
+st.write("This is a simple text")
 
 ##create a simple Dataframe
 
